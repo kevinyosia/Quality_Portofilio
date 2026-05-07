@@ -16,6 +16,8 @@ A collection of Quality Assurance projects covering API testing, UI automation, 
 ---
 
 ## 📁 Project Structure
+
+```
 Quality_Portfolio/
 ├── Postman/
 │   ├── ReqRes_API_Testing.json
@@ -26,7 +28,7 @@ Quality_Portfolio/
 ├── JMeter/
 │   └── load_test_plan.jmx
 └── README.md
-
+```
 ---
 
 ## 📌 Projects
