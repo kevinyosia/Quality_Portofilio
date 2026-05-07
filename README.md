@@ -1,31 +1,76 @@
-# QA Portfolio Project (API & UI Automation Testing)
+# 🧪 QA Testing Portfolio – Kevin Yosia
 
-## Tools & Tech Stack
-- **API Testing** : Postman, Newman
-- **UI Testing**  : Selenium WebDriver, Python, pytest
-- **Reporting**   : pytest-html
-- **Target App**  : Reqres.in (API), SauceDemo & DemoQA (UI)
+A collection of Quality Assurance projects covering API testing, UI automation, and performance testing using real-world practice platforms.
 
-## Test Coverage
-| Module | Tool | Total Test | Result |
-|---|---|---|---|
-| API - Users | Postman | 4 | 4 Passed |
-| API - Auth | Postman | 2 | 2 Passed |
-| API - Resources | Postman | 2 | 2 Passed |
-| UI - Login | Selenium | 5 | 5 Passed |
-| UI - Cart | Selenium | 3 | 3 Passed |
-| UI - Form & Alert | Selenium | 6 | 6 Passed |
-| **Total** | | **22** | **22 Passed** |
+---
 
+## 🛠️ Tools & Technologies
 
-## Struktur Project
+| Tool | Purpose |
+|---|---|
+| Postman | API Testing & Collection Runner |
+| Selenium WebDriver | UI Test Automation |
+| JMeter | Performance & Load Testing |
+| Python | Scripting for automation |
+
+---
+
+## 📁 Project Structure
+Quality_Portfolio/
+├── Postman/
+│   ├── ReqRes_API_Testing.json
+│   └── DemoQA_API_Testing.json
+├── Selenium/
+│   ├── demoqa_form_test.py
+│   └── demoqa_login_test.py
+├── JMeter/
+│   └── load_test_plan.jmx
+└── README.md
+
+---
+
+## 📌 Projects
+
+### 1. API Testing – ReqRes.in & DemoQA (Postman)
+- Tested CRUD endpoints: GET, POST, PUT, DELETE
+- Validated response status codes, response body, and data integrity
+- Used Postman Environment Variables for dynamic testing
+- Organized into collections with pre-request scripts and test assertions
+
+### 2. UI Test Automation – DemoQA (Selenium + Python)
+- Automated form input, button interactions, and element assertions
+- Covered scenarios: form submission, drag & drop, alerts, and iframe handling
+- Implemented implicit and explicit waits for stable test execution
+
+### 3. Performance Testing – JMeter
+- Simulated concurrent user load on target endpoints
+- Measured response time, throughput, and error rate
+- Generated summary reports for performance analysis
+
+---
+
+## ▶️ How to Run
+
+### Postman
+1. Import `.json` collection file into Postman
+2. Set environment variables if needed
+3. Run via Collection Runner or Newman CLI
+
+### Selenium
+```bash
+pip install selenium
+python selenium/demoqa_form_test.py
 ```
-QA_PROJECT/
-├── postman/          → Postman collection & screenshot
-├── selenium/
-│   ├── pages/        → Page Object Model
-│   ├── tests/        → Test scripts
-│   └── reports/      → HTML test report
-├── TEST_PLAN.md
-└── Test Case excel (FOR SELENIUM).xlsx
-```
+
+### JMeter
+1. Open `.jmx` file in Apache JMeter
+2. Configure thread count and ramp-up period
+3. Run and view results in Summary Report listener
+
+---
+
+## 📬 Contact
+
+**Kevin Yosia**
+📧 kevinsiregar3007@gmail.com
+🔗 [LinkedIn](https://linkedin.com/in/kevinyosia)
